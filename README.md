@@ -222,15 +222,16 @@ references used to generate the answer.
 
 ## Current Limitations
 
-- Supports text-based PDFs only.
-- Maximum upload size is 5 MB per PDF.
-- Maximum of 60 text chunks per uploaded document.
+- Supports text-based PDF documents only.
+- Maximum upload size is 25 MB per PDF.
+- Maximum of 100 text chunks per uploaded PDF.
+- Each chunk contains up to 200 words with a 40-word overlap.
+- Multiple PDF uploads are supported.
 - Scanned PDFs require additional OCR support.
 - Gemini requires an internet connection and API access.
-- Local cosine similarity is intended for smaller
-  document collections.
-- Retrieved context may not cover an entire long document.
-- AI-generated responses can contain errors.
+- Local cosine similarity is intended for smaller document collections.
+- Larger documents may require splitting due to the chunk limit.
+- AI-generated responses may contain errors.
 - Designed as a local single-user application.
 - Authentication and production security are not implemented.
 
