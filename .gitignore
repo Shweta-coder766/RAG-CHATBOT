@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Next.js build files
+.next/
+out/
+
+# Local databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Backup files
+working-backup/
+*.backup
+*.backup.js
+*.bak
+
+# Private documents
+uploads/
+*.pdf
+
+# Logs
+*.log
+
+# TypeScript build cache
+*.tsbuildinfo
