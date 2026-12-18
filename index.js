@@ -82,7 +82,7 @@ const upload = multer({
     storage: multer.memoryStorage(),
 
     limits: {
-        fileSize: 5 * 1024 * 1024
+        fileSize: 25 * 1024 * 1024
     }
 });
 
@@ -104,7 +104,7 @@ function route(handler) {
 // TEXT CHUNKING
 // ==========================================
 
-function splitText(text, size = 50, overlap = 10) {
+function splitText(text, size = 200, overlap = 40) {
 
     const words = text.split(/\s+/).filter(Boolean);
 
@@ -369,7 +369,7 @@ app.post(
 
         const chunks = splitText(extractedText);
 
-        if (chunks.length > 60) {
+        if (chunks.length > 100) {
 
             return res.status(400).json({
 
@@ -1276,7 +1276,7 @@ app.use((error, req, res, next) => {
 
             message: error.code === "LIMIT_FILE_SIZE"
 
-                ? "Maximum PDF size is 5 MB"
+                ? "Maximum PDF size is 25 MB"
 
                 : error.message
         });

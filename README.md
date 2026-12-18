@@ -1,4 +1,4 @@
-# DocuMind — AI-Powered RAG Chatbot
+# RAG-CHATBOT — AI-Powered RAG ASSISTANT
 
 An intelligent document chatbot that allows users to upload
 multiple PDF documents and ask natural-language questions

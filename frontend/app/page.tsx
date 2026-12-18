@@ -150,11 +150,11 @@ useEffect(() => {
         continue;
       }
 
-      // Maximum file size: 5 MB
+      // Maximum file size: 25 MB
 
-      if (file.size > 5 * 1024 * 1024) {
+      if (file.size > 25 * 1024 * 1024) {
         failures.push(
-          `${file.name}: Maximum size is 5 MB`
+          `${file.name}: Maximum size is 25 MB`
         );
         continue;
       }
@@ -526,7 +526,7 @@ async function openChat(id: string) {
 
           <div>
             <h1 className="text-xl font-bold">
-              RAG Assistant
+              RAG-CHATBOT
             </h1>
 
             <p className="text-xs text-slate-400">
@@ -603,7 +603,7 @@ async function openChat(id: string) {
           </p>
 
           <p className="mt-1 text-xs text-slate-500">
-            PDF, DOCX, TXT - Maximum 5 MB per file
+            PDF - Maximum 25 MB per file
           </p>
 
           <input
@@ -874,7 +874,7 @@ async function openChat(id: string) {
           <Database size={16} className="text-emerald-400" />
 
           <span className="text-slate-400">
-            MongoDB document storage
+            SQLite document storage
           </span>
 
         </div>
@@ -896,7 +896,7 @@ async function openChat(id: string) {
             </h2>
 
             <p className="text-sm text-slate-400">
-              Powered by Gemini and MongoDB
+              Powered by Gemini and SQLite
             </p>
 
           </div>
